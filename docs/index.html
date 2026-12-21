@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Falsity — A second look at every frame.</title>
+  <meta name="description" content="Falsity is a free, local overlay for video calls. It measures the picture against itself and shows where the image stops behaving like a camera. No model. No cloud. No model downloads.">
+  <meta name="theme-color" content="#050C2A">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://oldpengwin.github.io/falsity/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Falsity — A second look at every frame.">
+  <meta property="og:description" content="A local overlay for video calls that surfaces where the picture stops behaving like a camera. No model. No cloud. No model downloads.">
+  <meta property="og:url" content="https://oldpengwin.github.io/falsity/">
+  <meta property="og:image" content="https://oldpengwin.github.io/falsity/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Falsity — A second look at every frame.">
+  <meta name="twitter:description" content="A local overlay for video calls that surfaces where the picture stops behaving like a camera. No model. No cloud. No model downloads.">
+  <meta name="twitter:image" content="https://oldpengwin.github.io/falsity/assets/og-image.png">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Falsity",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Windows 10",
+    "softwareVersion": "0.1.0",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "downloadUrl": "https://github.com/oldpengwin/falsity/releases/latest",
+    "description": "A free, local, deterministic overlay that surfaces visual anomalies during video calls. No trained models, no model downloads and no cloud."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="site-bg" aria-hidden="true">
+    <canvas id="signal"></canvas>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Falsity home">
+        <img src="assets/falsity-logo.png" width="40" height="40" alt="">
+        <span>Falsity</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#un">Programme</a>
+        <a href="#install">Install</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="un-badge" href="#un" aria-label="Made for the UN Feminism and AI programme">
+          <span class="un-seal" aria-hidden="true">UN</span>
+          <span class="un-text">Feminism &amp; AI programme</span>
+        </a>
+        <a class="icon-link" href="https://github.com/oldpengwin/falsity" aria-label="Falsity on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-4.3 1.4-4.3-2.1-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.7 4.7 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.2-.4-3.7 1.4a12.7 12.7 0 0 0-6.8 0C6 1.3 4.8 1.7 4.8 1.7a4.4 4.4 0 0 0-.1 3.3A4.7 4.7 0 0 0 3.4 8.3c0 4.6 2.7 5.7 5.5 6-.5.5-.5 1-.5 2V21"/>
+          </svg>
+        </a>
+        <a class="btn btn-small btn-ghost" href="#install">Download</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <h1 id="hero-title">A second look<br>at every frame.</h1>
+          <p class="lede">Falsity is a local overlay for video calls. It measures the picture against itself and shows where the image stops behaving like a camera.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/oldpengwin/falsity/releases/download/v0.1.0/Falsity-Setup-0.1.0.exe">Download for Windows</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+          <p class="meta">Free · Windows 10+ · 64-bit · No model downloads</p>
+        </div>
+
+        <figure class="demo">
+          <div class="demo-window">
+            <video id="demo-video" poster="assets/demo-poster.jpg" muted loop playsinline preload="metadata"
+                   aria-label="Falsity advert: a found 1970 telephone commercial recut with the Falsity heat field.">
+              <source src="assets/demo-web.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption class="demo-caption">
+            <span>Found advert, 1970 · recut with Falsity.</span>
+            <span class="demo-controls">
+              <button class="motion-toggle" id="sound-toggle" type="button" aria-pressed="false">Sound off</button>
+              <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="true">Pause motion</button>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#how">
+        Scroll to see the signal
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15m0 0 6-6m-6 6-6-6"/></svg>
+      </a>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="how-title">The frame is the witness.</h2>
+          <p>Falsity doesn’t look for a particular face or a trained signature. It watches how this call behaves and asks a simpler question: where does the picture stop agreeing with itself?</p>
+        </div>
+
+        <div class="how-grid">
+          <ol class="steps">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <h3>Read the stream</h3>
+                <p>It begins with the frame already on your screen: light, edge, motion and timing.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <h3>Measure the normal</h3>
+                <p>It waits for a short baseline of this call, on this machine. Nothing leaves the room.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <h3>Surface the difference</h3>
+                <p>A heat field grows where the picture stops agreeing with itself. You get a direction to look, not a verdict.</p>
+              </div>
+            </li>
+          </ol>
+
+          <figure class="heat-card">
+            <img src="assets/heat.png" width="480" height="360" alt="A synthetic test subject with a green and blue thermal field around the face.">
+            <figcaption>Synthetic test subject · the measured field.</figcaption>
+          </figure>
+        </div>
+
+        <p class="pull">Evidence, not a verdict.</p>
+      </div>
+    </section>
+
+    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <div class="privacy-head">
+          <h2 id="privacy-title">Nothing leaves the room.</h2>
+          <p>Falsity runs on your PC. The frames, scores and baseline stay in memory. No account. No telemetry. No cloud.</p>
+        </div>
+
+        <ul class="facts">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h.01M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 14 0M2 9.5a15 15 0 0 1 20 0"/><path d="M2 2l20 20"/></svg>
+            <strong>No upload</strong>
+            <span>The call is not sent anywhere.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <strong>No model download</strong>
+            <span>No weights, no runtime, no training.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-7 9.5-7 9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="2.7"/><path d="M3 3l18 18"/></svg>
+            <strong>No recording</strong>
+            <span>Falsity does not save the meeting.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h16"/><path d="M8 15l3-3 2.5 2L18 9"/></svg>
+            <strong>No training</strong>
+            <span>Your call is not used to improve a model.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="un" id="un" aria-labelledby="un-title">
+      <div class="container un-layout">
+        <div class="un-seal un-seal-lg" aria-hidden="true">UN</div>
+        <div>
+          <h2 id="un-title">Made for the UN Feminism &amp; AI programme.</h2>
+          <p>Synthetic media is used to impersonate, harass and silence. Falsity is a small, local instrument for the people who have to look twice.</p>
+          <blockquote>A second look is a form of care.</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="install" id="install" aria-labelledby="install-title">
+      <div class="container">
+        <div class="install-head">
+          <div>
+            <h2 id="install-title">Take a second look.</h2>
+            <p>Free for Windows 10 and later. Use the installer for a normal setup, or the portable zip to run from a folder.</p>
+          </div>
+          <div class="install-actions">
+            <a class="btn btn-primary btn-large" href="https://github.com/oldpengwin/falsity/releases/download/v0.1.0/Falsity-Setup-0.1.0.exe">Download installer</a>
+            <a class="btn btn-outline btn-large" href="https://github.com/oldpengwin/falsity/releases/download/v0.1.0/Falsity-0.1.0-windows-x64.zip">Portable zip</a>
+          </div>
+        </div>
+
+        <p class="fine">Version 0.1.0 · x64 · unsigned build. Windows SmartScreen may warn. No source code is included.</p>
+
+        <ul class="requirements">
+          <li>Windows 10 version 2004 or later</li>
+          <li>64-bit PC</li>
+          <li>No Python installation</li>
+          <li>No GPU, account or model download</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-inner">
+        <h2 id="faq-title">Small questions, straight answers.</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Is Falsity a deepfake detector?</summary>
+            <p>It is a deterministic anomaly indicator. It does not certify that a face is real or fake. It shows where the picture stops agreeing with itself, so a person can look closer.</p>
+          </details>
+          <details>
+            <summary>Does it use a trained model?</summary>
+            <p>No. The build contains no pre-trained weights and no model runtime. There is no model download and no training on your calls.</p>
+          </details>
+          <details>
+            <summary>What leaves my computer?</summary>
+            <p>Nothing by default. There is no telemetry, account or background upload. Frames, scores and the baseline stay in memory on this PC; a local log stays on disk.</p>
+          </details>
+          <details>
+            <summary>Why does it need a baseline?</summary>
+            <p>Every camera, room, codec and call platform is different. Falsity measures a short stretch of this stream first, then looks for changes that depart from it.</p>
+          </details>
+          <details>
+            <summary>What does the UN badge mean?</summary>
+            <p>Falsity was made for the UN Feminism &amp; AI programme. The badge is a programme mark, not an official UN product seal.</p>
+          </details>
+          <details>
+            <summary>Why is the source not public?</summary>
+            <p>The public build is compiled, not open source. The release page includes the licence, third-party notices and checksums. The detector source is kept private.</p>
+          </details>
+          <details>
+            <summary>Does it work on macOS or Linux?</summary>
+            <p>No. The public build is Windows 10 or later, 64-bit.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top" aria-label="Falsity home">
+          <img src="assets/falsity-logo.png" width="36" height="36" alt="">
+          <span>Falsity</span>
+        </a>
+        <p class="footer-line">A second look at every frame.</p>
+        <div class="footer-links">
+          <a href="https://github.com/oldpengwin/falsity">GitHub</a>
+          <a href="https://github.com/oldpengwin/falsity/releases/latest">Releases</a>
+          <a href="https://github.com/oldpengwin/falsity/blob/main/LICENSE.md">Licence</a>
+          <a href="https://github.com/oldpengwin/falsity/blob/main/THIRD-PARTY-NOTICES.txt">Notices</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-badge">
+          <span class="un-seal" aria-hidden="true">UN</span>
+          <span>Made for the UN Feminism &amp; AI programme.</span>
+        </div>
+        <p>© 2026 oxfrost · Free for Windows · Source not included</p>
+      </div>
+
+      <p class="credit">Advert footage: <a href="https://archive.org/details/Televisi1970">Television Commercials: Telephone</a> (1970), Prelinger Archives, public domain, via Internet Archive. The advert is recut as a Falsity piece.</p>
+      <p class="credit">Falsity is not a certified deepfake detector. It reports evidence relative to a baseline.</p>
+    </div>
+  </footer>
+</body>
+</html>
