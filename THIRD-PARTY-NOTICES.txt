@@ -8,8 +8,7 @@ The Falsity detector source is not included in this release.
 
 The compiled release omits PyAV, PyVirtualCam and OpenCV's videoio FFmpeg
 plugin. Those components bundle or depend on GPL code, which would require the
-detector source to be released. Their licence texts remain in licenses/ for
-reference to the development build.
+detector source to be released.
 
 Runtime components
 ------------------
