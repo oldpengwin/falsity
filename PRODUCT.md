@@ -52,9 +52,8 @@ Confirmed:
 - No telemetry or background upload by default.
 - No source code in the public repository or the public binary.
 - The compiled build is unsigned and may trigger Windows SmartScreen.
-- The binary is the live overlay; the file bitstream, provenance and
-  steganography tools and the optional active-probe sender are not in the public
-  build.
+- The binary is the live overlay; the file tools and the optional active-probe
+  sender are not in the public build.
 - A per-user Windows installer with a Start Menu shortcut and uninstaller, plus
   the portable archive.
 - A 36-second public-domain found-footage advert, recut as the site demo.
