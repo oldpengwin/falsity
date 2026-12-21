@@ -2,8 +2,8 @@
 
 <!-- impeccable:product-schema 1 -->
 
-This file was written from the owner's explicit brief on 2026-12-21. No
-additional product interview was performed; inferred items are marked.
+This file reflects the owner's 2026-12-21 redesign brief. No additional product
+claims were added.
 
 ## Platform
 
@@ -11,104 +11,85 @@ web
 
 ## Stack
 
-Static HTML, CSS and JavaScript for the GitHub Pages site. The Windows
-application and its standalone build remain outside this site.
+Static HTML, CSS and JavaScript on GitHub Pages. The Windows application and its
+compiled release remain outside the site.
 
 ## Users
 
-People in live video calls who want a second opinion on the picture. Primary
-users are call participants, moderators, researchers, civil-society
-practitioners and programme audiences who need a local tool that does not send
-their meeting to a server. Secondary users are people evaluating Falsity before
-downloading it.
+People on video calls who want a second opinion on the picture, and people
+evaluating Falsity before downloading it. They value a local check more than a
+cloud service.
 
 ## Product Purpose
 
-Falsity is a free Windows overlay that watches a framed region of a video call
-and surfaces visual anomalies as a heat field. Success means a visitor
-understands the offer in one viewport, trusts the privacy model, and can install
-the app without reading internal documentation.
+Falsity is a free Windows overlay. It watches a framed region of a video call
+and marks where the picture departs from the call's own measured baseline.
+
+The site has one job: let a visitor understand the product, see it, and download
+it. Success means that happens in the first viewport. The second viewport is the
+FAQ and nothing else.
 
 ## Positioning
 
-A local, deterministic visual check with no pre-trained model, no model
-download, no cloud and no telemetry. It reports evidence against the stream's
-own measured baseline rather than claiming to prove a face is real or fake.
+A local check with no trained model, no model download, no cloud and no upload.
+It reports evidence against the stream's own baseline. It never proves a face is
+real or fake.
 
 ## Operating Context
 
-Windows 10 version 2004 or later, x64. The user places the overlay over a video
-call (Zoom, Meet, Teams or any captured screen), keeps a little background
-visible and lets it calibrate. The website is a GitHub Pages marketing surface
-for the same product. The public binary is the live overlay; the private
-development source contains additional file-forensics tools.
+Windows 10 version 2004 or later, 64-bit. The user places the overlay over a
+video call, keeps some background in frame, and lets it calibrate.
 
 ## Capabilities and Constraints
 
-Confirmed:
-
-- A free, local, screen-overlay build for Windows.
-- No pre-trained weights, no learned face detector and no model runtime.
+- Free, local, screen-overlay build for Windows.
+- No pre-trained weights, learned face detector, model runtime or model download.
 - No telemetry or background upload by default.
-- No source code in the public repository or the public binary.
-- The compiled build is unsigned and may trigger Windows SmartScreen.
-- The binary is the live overlay; the file tools and the optional active-probe
-  sender are not in the public build.
-- A per-user Windows installer with a Start Menu shortcut and uninstaller, plus
-  the portable archive.
-- A 36-second public-domain found-footage advert, recut as the site demo.
-- The public site has to remain deployable on GitHub Pages with no build server.
-
-Undecided or owner-supplied:
-
-- The exact UN programme affiliation and its display rules. The owner supplied
-  the phrase "UN Feminism and AI programme". No official UN emblem asset was
-  supplied.
+- Public build is the live overlay. Source and additional file tools are private.
+- Installer is per-user and unsigned.
+- Site is two viewports only: product/film, then FAQ.
+- Top bar carries the actual UN emblem and the actual GitHub mark.
 
 ## Brand Commitments
 
-- The name **Falsity**.
-- The existing blue smiley mark and the heat-field visual language.
-- The phrase "A second look at every frame" is the current public promise.
-- The owner's requested programme line: **UN Feminism & AI programme**.
-- The owner wants a clean, modern startup presentation, not a research-paper
-  layout.
-- The current blue, cyan and thermal-orange material treatment is the starting
-  point for the website and README; it may be extended but not replaced with an
-  unrelated identity.
-- One continuous dynamic halftone/heat field behind the whole site, not a stack
-  of section panels.
-- A found-advert demo: a public-domain 1970 telephone commercial recut on the
-  same field. The archive frame stays 4:3 within a 16:9 cut.
-- The UN mark is a custom typographic programme mark. No official UN emblem or
-  programme URL was supplied.
+- **Falsity**, the blue smiley mark, and "A second look at every frame."
+- One fixed, full-page background that visibly moves: a deep navy field, an
+  electric-blue halftone wave, and restrained thermal light.
+- No section panels, no cards, no custom UN roundel, no synthetic egg-face image.
+- The top bar: Falsity, FAQ, UN emblem, GitHub mark, Download.
+- First viewport: product name, what it does, download, and the 15-second film on
+  the right.
+- Second viewport: FAQ only.
+- Copy is short and declarative. The reference register is Pangram, not a
+  long-form brochure.
+- "Made for the UN Feminism & AI programme" is a statement about the work. The
+  product is not a UN product and the site says so in the FAQ.
 
 ## Evidence on Hand
 
-- Public source-free release repository: https://github.com/oldpengwin/falsity
-- The 0.1.0 Windows release, installer and portable archive.
-- The reskinned advert: `docs/assets/demo.mp4`, with `demo-web.mp4` for the
-  site.
-- `heat.png` — the synthetic test pair heat field.
-- `falsity-logo.png` — the blue smiley mark.
-- The private source repository and the 105-test suite.
-- No testimonials, customers, funding, benchmark results or press coverage are
-  available and none may be invented.
+- Public repository: https://github.com/oldpengwin/falsity
+- Release 0.1.0 with installer, portable archive and checksums.
+- 15-second demo film: an adaptation of the narrative beats in *Television
+  Commercials: Telephone* (1970), Prelinger Archives, public domain. The archival
+  phone still is public-domain footage; the modern call is a simulated, stated
+  demo with an AI-generated face and voice.
+- No testimonials, customers, funding, benchmarks or press coverage. None are
+  invented.
 
 ## Product Principles
 
-- Local by default; the meeting is not uploaded.
+- Local by default.
+- The frame is the evidence.
 - Evidence, not a verdict.
-- No learned population prior; the method is fixed and inspectable in principle.
-- The interface should make the signal legible before it explains the maths.
-- The public build must be honest about what it does not contain.
+- The first viewport is the product, not a preface.
+- No AI filler.
+- The build must be honest about what it does not contain.
 
 ## Accessibility & Inclusion
 
-- WCAG AA contrast for text and controls.
-- Keyboard-reachable navigation and visible focus states.
-- Reduced-motion treatment for every nonessential animation.
-- The site should work on mobile, tablet and desktop widths.
-- The programme line must not be presented as an official UN endorsement unless
-  the owner supplies the authorisation.
-- The advert carries embedded captions and a visible Sound control.
+- WCAG AA text and controls.
+- Keyboard reachable; visible focus.
+- Reduced motion stops the background and the film.
+- Mobile and desktop.
+- Film carries text so it works muted.
+- The UN programme line is not presented as an official UN product endorsement.
