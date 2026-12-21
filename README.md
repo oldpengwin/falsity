@@ -61,13 +61,14 @@ end-to-end generator can all remove the traces the overlay looks for.
 - Deterministic frame, block, light-field, geometry and temporal tests.
 - Framed face/background physics checks.
 - Optional WASAPI loopback audio checks when the loopback device is available.
-- Deterministic file/bitstream and provenance checks through the command line.
 - No pretrained weights and no model runtime.
 
-The optional active light-probe sender is not included in this compiled release.
-Its virtual-camera dependency is GPLv2, which would require the detector source
-to be released under GPLv2. The overlay still contains the probe correlation
-path for externally supplied probe timelines.
+This compiled release is the live overlay. The separate file bitstream,
+provenance and steganography tools in the development build are not included.
+The optional active light-probe sender is also not included: its virtual-camera
+dependency is GPLv2, which would require the detector source to be released
+under GPLv2. The overlay still contains the probe correlation path for
+externally supplied probe timelines.
 
 The overlay is aimed at live video. Audio is treated as a consistency signal,
 not as a speaker-recognition or voice-authenticity model.
@@ -113,4 +114,4 @@ Falsity is freeware. See [LICENSE.md](LICENSE.md).
 
 See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) and the `licenses/` folder.
 The compiled release includes the Python runtime, NumPy, SciPy, OpenCV, Pillow,
-mss, PyAV, PyAudioWPatch and their bundled libraries.
+mss, PyAudioWPatch and their bundled libraries.

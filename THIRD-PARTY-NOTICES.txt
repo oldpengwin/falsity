@@ -6,6 +6,11 @@ release. Full license texts are in the licenses/ directory.
 
 The Falsity detector source is not included in this release.
 
+The compiled release omits PyAV, PyVirtualCam and OpenCV's videoio FFmpeg
+plugin. Those components bundle or depend on GPL code, which would require the
+detector source to be released. Their licence texts remain in licenses/ for
+reference to the development build.
+
 Runtime components
 ------------------
 
@@ -42,11 +47,6 @@ mss 10.2.0
   License: MIT
   Text: licenses/mss-LICENSE.txt
 
-PyAV 18.0.0
-  License: BSD-3-Clause
-  Text: licenses/PyAV-LICENSE.txt
-        licenses/PyAV-AUTHORS.rst
-
 PyAudioWPatch 0.2.12.9
   License: Apache License 2.0 (PortAudio components: MIT)
   Text: licenses/PyAudioWPatch-LICENSE.txt
@@ -59,13 +59,6 @@ cffi 2.0.0
 OpenSSL 3.0.16
   License: Apache License 2.0
   Text: licenses/OpenSSL-LICENSE.txt
-
-FFmpeg libraries
-  Bundled through OpenCV and PyAV. License: LGPL-2.1-or-later and the
-  component-specific terms recorded by the bundling projects.
-  Text: licenses/FFmpeg-COPYING-LGPLv2.1.txt
-        licenses/FFmpeg-COPYING-GPLv2.txt
-  Source: https://ffmpeg.org/releases/ and https://github.com/FFmpeg/FFmpeg
 
 Microsoft Visual C++ runtime
   Redistributable components are included. They remain subject to Microsoft's
