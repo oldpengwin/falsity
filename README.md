@@ -29,7 +29,7 @@ No model. No cloud. No upload.</p>
 
 <a href="https://oldpengwin.github.io/falsity/"><img width="100%" src="docs/assets/demo.gif" alt="Falsity film: a simulated call with an AI-generated face, the Falsity overlay marking the frame, then the end card."></a>
 
-<p><sub>The 15-second film. The 1970 telephone still is public domain; the modern call, face and voice are synthetic. <a href="https://oldpengwin.github.io/falsity/">Watch it with sound</a>.</sub></p>
+<p><sub>The 15-second film. <a href="https://oldpengwin.github.io/falsity/">Watch it with sound</a>.</sub></p>
 
 </div>
 
@@ -71,11 +71,9 @@ face detector, no model runtime and no training on your calls.
 
 ## The film
 
-A 15-second adaptation of the narrative beats in *Television Commercials:
-Telephone* (1970): a communication technology becomes trusted, the face becomes
-synthetic, and the picture gets a second look.
+A 15-second typographic film in black, white and red: a voice was trusted, then
+a face, then the face could be made. Falsity gives the picture a second look.
 
-- **Archive still:** Prelinger Archives, public domain.
 - **Modern call:** simulated, with an AI-generated subject and voice. It is not a
   recording of a real person or a real call.
 - **Falsity overlay:** simulated in the film.
@@ -101,16 +99,13 @@ privacy, Windows requirements, the source and the official-UN question.
 
 ## Credits
 
-The film uses a public-domain still from [Television Commercials:
-Telephone](https://archive.org/details/Televisi1970) (1970), Prelinger Archives,
-public domain, via Internet Archive. The modern call, face and voice are
-synthetic.
+The modern call, face and voice are synthetic.
 
 The UN emblem is the official emblem of the United Nations, used as the programme
 mark. Falsity is not a UN product.
 
-Site type: Bricolage Grotesque. The film's small metadata uses Geist. Both are
-SIL Open Font License 1.1; licences are in `docs/assets/fonts/`.
+Site type: Bricolage Grotesque. The film's labels use Geist Mono. Both are SIL
+Open Font License 1.1; licences are in `docs/assets/fonts/`.
 
 The compiled release includes the Python runtime, NumPy, SciPy, OpenCV, Pillow,
 mss, PyAudioWPatch and their bundled libraries. See

@@ -42,17 +42,23 @@ Live copy:
 | Cyan | `#6CF4FF` | Signal, active accents |
 | Heat | `#FF5D3A` | Thermal light, `watch` |
 | Text | `#F4F7FF` | Primary type |
+| Film ink | `#050505` | Film cut, negative space |
+| Film paper | `#F2EFE5` | Film cut, white card |
+| Film red | `#FF2A1A` | Film cut, signal and type |
 | UN blue | `#009EDB` | Official UN emblem only |
 
 Thermal colour is never the only carrier of meaning. The film and FAQ label the
-same thing in text.
+same thing in text. The site's field is blue and thermal; the film is a
+deliberate black/white/red cut against it. The Falsity mark stays blue and the
+UN emblem stays white in the film.
 
 ## Type
 
 - **Display and body:** Bricolage Grotesque, 400–600. Hero and film headlines at
   0.9–0.98 line height and no tighter than -0.04em. The site is one family; it
   gives the small answers the same voice as the title.
-- **Film metadata:** Geist, 16px, uppercase, tracked. No monospace costume.
+- **Film metadata:** Geist Mono, 13–16px, uppercase, tracked. It is data, not
+  costume.
 
 Self-hosted in `docs/assets/fonts/`. Licences: SIL Open Font License 1.1, included
 beside the files. No webfont request leaves the page.
@@ -72,7 +78,7 @@ beside the files. No webfont request leaves the page.
   the left; the 16:9 film on the right. The film is the explanation.
 - **FAQ:** a large `FAQ` label on the left and native `details`/`summary` rows on
   the right.
-- No footer. The film credit and the UN question live in the FAQ.
+- No footer. The FAQ carries the synthetic-call answer and the UN question.
 - Mobile is composed, not collapsed: one column, full-width type, 16px gutters,
   the same top bar. The wordmark hides below 760px; the marks and download stay.
 
@@ -83,8 +89,9 @@ beside the files. No webfont request leaves the page.
   a capped 30fps.
 - The field covers the whole viewport and continues across both screens. It
   pauses when the tab is hidden and respects `prefers-reduced-motion`.
-- The film autoplays muted and loops. The sound and motion buttons sit beneath
-  the film; sound is explicit, never forced.
+- The film autoplays muted and loops. Its five cuts land on a 120 BPM grid. The
+  sound and motion buttons sit beneath the film; sound is explicit, never
+  forced.
 - Pause stops the film and the field. Reduced motion starts paused; the visitor
   can press play.
 - No scroll-reveal animation, no scroll-jacking, no marquee. Content is visible
@@ -98,7 +105,7 @@ beside the files. No webfont request leaves the page.
   not an official UN product seal.
 - **Repository mark:** the official GitHub mark, in white for the dark bar.
 - **Film window:** 16:9, one thin border, no browser chrome. The film carries its
-  own title, source label and end card. The site adds only sound and pause.
+  own labels and end card. The site adds only sound and pause.
 - **Controls:** two icon buttons, focus-visible, `aria-pressed`, labels that
   change with state. No caption row.
 - **FAQ:** native `details`/`summary` with a rotating chevron; no scripted
@@ -108,20 +115,31 @@ beside the files. No webfont request leaves the page.
 
 ## Film
 
-- 15 seconds, 1920×1080, 30fps. A new narrative, not a recolour.
-- **Beats:** a 1970 telephone still; a simulated call with an AI-generated face;
-  the face made synthetic; Falsity's overlay, frame and heat; the end card.
-- **Copy:** "The telephone taught us to trust a voice." → "The screen taught us
-  to trust a face." → "They said a face couldn't be made. It can." → "Falsity
-  shows where." → "A second look at every frame."
+- 15 seconds, 1920×1080, 30fps. Five three-second cuts on a 120 BPM grid.
+- **World:** a brutalist data dossier. Black `#050505`, paper `#F2EFE5`, red
+  `#FF2A1A`; white/black halftone plates; 3D signal-cube clusters; red pixel
+  data; white ROI; hard cuts; giant Bricolage type and Geist Mono labels.
+- **Beats:** white halftone telephone on black; white card with a black halftone
+  face; full-bleed glitch face; the product overlay; the end card.
+- **Copy:** "We trusted a voice." → "Then we trusted a face." → "They said a face
+  couldn't be made. It can." → "Falsity shows where." → "A second look at every
+  frame."
 - **Archive:** a still from *Television Commercials: Telephone* (1970), Prelinger
   Archives, public domain. No old audio and no old copy is reused.
-- **Modern call:** simulated. The face is AI-generated and the voice is synthetic
-  neural TTS. Labels in the film say "Simulated call".
-- **Product overlay:** the ROI, heat, scan and `watch` band are simulated in the
-  film. No real call is recorded.
+- **Modern call:** simulated. The face is AI-generated; the voice is synthetic
+  British TTS. The film labels it `SYNTHETIC`; the FAQ answers "Is the call
+  real?".
+- **Product overlay:** the ROI, red data field, scan and `WATCH` label are
+  simulated. No real call is recorded.
+- **Sound:** original 120 BPM score and sound design: dial tone, rotary ticks,
+  CRT power-on, four-on-the-floor, clap, hats, A-minor sub bass, cold arp, pad,
+  bitcrush stutter, impacts, riser, scanner ticks, watch beep and chime.
+- **Voice:** a British female Kokoro voice, processed for presence and clarity.
+  No vintage filter on the narration.
 - **UN emblem:** official artwork on the end card, with "Made for the UN Feminism
   & AI programme". Falsity is not a UN product.
+- **No provenance on the site:** the page does not name the archive or the
+  production sources. The production record is in `STORYBOARD.md`.
 - **Storyboard:** `STORYBOARD.md`.
 
 ## Accessibility
@@ -132,7 +150,8 @@ beside the files. No webfont request leaves the page.
 - Skip link, keyboard-operable controls, `aria-pressed` with changing labels.
 - Reduced motion stops the field and the film until the visitor presses play.
 - The film carries its story in text, so it works muted. Sound is opt-in.
-- The film labels the simulated call and the synthetic subject.
+- The film labels the synthetic beat (`03 / SYNTHETIC`) and the site answers
+  whether the call is real.
 - No motion is required to understand the claim, the limits or the download.
 
 ## Do not
@@ -145,6 +164,8 @@ beside the files. No webfont request leaves the page.
 - Replace the blue/cyan/thermal field with a generic startup gradient.
 - Add solid section panels that break the one-field idea.
 - Add a third viewport, a footer, a card grid or a feature catalogue.
+- Put archive names, source links or production provenance on the site. That is
+  not product information; it stays in the production record.
 
 ## Source of record
 

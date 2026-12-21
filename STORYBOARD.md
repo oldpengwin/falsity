@@ -1,71 +1,86 @@
 # Falsity — 15-second film
 
-## What it does
+## What it is
 
-A 15-second launch film. It takes the narrative arc of the found 1970 telephone
-commercial and moves it forward: a communication technology becomes trusted, the
-next screen makes a face travel, the face can now be made, and Falsity gives the
-picture a second look.
+A 15-second launch film in black, white and red. Five three-second cuts, a
+120 BPM tech score, one synthetic voice, and a type system that does the
+shouting. The story is the same old one: a communication technology becomes
+trusted, then the face can be made, then the picture needs a second look.
 
-The film uses one public-domain archival still. The modern call is a simulated
-call with an AI-generated subject and voice. No real person's footage or voice is
-used in the new call.
+The visual grammar is a brutalist data dossier: white halftone plates, a white
+paper cut, red pixels and 3D signal cubes, hard cuts, and giant kinetic type.
+No character or asset from the style reference is used.
 
-## The old story, and the new one
+## The old story and the new one
 
-| Timecode | Old commercial beat | Adapted beat |
+| Old beat | New beat | On screen |
 |---|---|---|
-| 0:00 | "Area code 603, Mount Washington, New Hampshire." A phone reaches a mountain. | The telephone taught us to trust a voice. |
-| 0:13 | "The world's first cog railway." A new machine makes an impossible distance ordinary. | The screen taught us to trust a face. |
-| 0:23 | "A lot of folks said it couldn't be done. But it was." | They said a face couldn't be made. It can. |
-| 0:30 | "Keep in touch with home by phone." The new technology becomes ordinary trust. | Falsity shows where the picture stops behaving like a camera. |
-| 3:55 | "They said it couldn't be done, but it was." | A second look at every frame. |
+| The telephone reaches the mountain. A voice crosses a country. | We trusted a voice. | WE TRUSTED / A VOICE. |
+| A new machine makes an impossible distance ordinary. | Then we trusted a face. | THEN WE TRUSTED / A FACE. |
+| "A lot of folks said it couldn't be done. But it was." | They said a face couldn't be made. It can. | THEY SAID A FACE COULDN'T BE MADE. / IT CAN. |
+| Keep in touch with home by phone. | Falsity shows where. | FALSITY / SHOWS WHERE. |
+| "They said it couldn't be done, but it was." | A second look at every frame. | A SECOND LOOK / AT EVERY FRAME. |
 
-The old ad sold connection. The new film sells the second look that connection
-now needs.
-
-## Film
+## Cut
 
 1920 × 1080. 30 fps. 15.0 seconds. 16:9. Autoplays muted on the site; sound is
-opt-in.
+opt-in. Every cut lands on a 120 BPM beat: 3.0, 6.0, 9.0, 12.0 seconds.
 
-| Scene | Time | Picture | On screen | Voice | Sound |
-|---|---|---|---|---|---|
-| 1 Voice | 0.0–2.8 | Rotary telephone, 1970. Blue duotone, full bleed. | The telephone taught us to trust a voice. | same | Low music pulse. |
-| 2 Face | 2.8–5.6 | Simulated video call. AI-generated subject. | The screen taught us to trust a face. | same | Pulse continues. |
-| 3 Synthetic | 5.6–8.6 | The same face, scan-slipped and colour-separated. | They said a face couldn't be made. **It can.** | same | Riser, low impact. |
-| 4 Second look | 8.6–12.2 | The face returns. Falsity overlay: frame, heat, `watch`. | Falsity shows where. | Falsity shows where the picture stops behaving like a camera. | Drop, small scan ticks. |
-| 5 Close | 12.2–15.0 | Dark moving field. Falsity mark. UN emblem. | Falsity. A second look at every frame. Download for Windows. | A second look at every frame. | Resolve, fade. |
+| Time | Picture | Copy | Voice | Sound |
+|---|---|---|---|---|
+| 0.0–3.0 | Black left. White halftone telephone on the right. Red 3D signal cubes assemble in the corner. | WE TRUSTED / **A VOICE.** | We trusted a voice. | Dial tone, low kick, dark pad; thud on the word. |
+| 3.0–6.0 | Hard cut to paper white. Black halftone face. Black/red signal cubes. | THEN WE TRUSTED / **A FACE.** | Then we trusted a face. | CRT power-on, four-on-the-floor, clap, cold arp. |
+| 6.0–9.0 | Full-bleed black/white face, red split, glitch bars, red cubes. | THEY SAID A FACE COULDN'T BE MADE. / **IT CAN.** | They said a face couldn't be made. It can. | Bitcrush stutter, drop, impact on "It can.", riser. |
+| 9.0–12.0 | Face plate on the right; red data grid and white ROI; `WATCH` label. Black left. | **FALSITY** / **SHOWS WHERE.** | Falsity shows where. | Full drop, scanner ticks, watch beep, sub bass. |
+| 12.0–15.0 | Black end card. Red signal-cube pyramid. Actual UN emblem. | A SECOND LOOK / AT EVERY FRAME. Download for Windows. | A second look at every frame. | Final chord, chime, resolve. |
 
-## Text
+## Type and motion
 
-- The telephone taught us to trust a voice.
-- The screen taught us to trust a face.
-- They said a face couldn't be made. It can.
-- Falsity shows where.
-- A second look at every frame.
-- Download for Windows.
+- **Type:** Bricolage Grotesque for the statement; Geist Mono for `01 / VOICE`,
+  `02 / FACE`, `03 / SYNTHETIC`, `05 / SECOND LOOK`; the `WATCH` status.
+- **Colour:** ink `#050505`, paper `#F2EFE5`, red `#FF2A1A`. The Falsity mark
+  stays blue; the UN emblem stays white.
+- **Hits:** small lines wipe on; big words slam from 1.09 scale to 1; red dots
+  pop; scenes are hard cuts on the beat, not dissolves.
+- **Textures:** white-on-black and black-on-white halftone plates; red pixel
+  blocks; 3D isometric cubes; a 1px white ROI and red data field.
+- **No panels, no gradients, no stock UI chrome, no custom UN roundel, no
+  synthetic egg.**
 
-## Assets
+## Voice and score
 
-- **Archive still:** a frame from *Television Commercials: Telephone* (1970),
-  Prelinger Archives / Internet Archive, public domain, at 01:02.5.
-- **Face:** AI-generated synthetic subject, not a real person. Shown in a
-  simulated call.
-- **Voice:** synthetic neural TTS.
-- **Falsity overlay:** simulated in code for the film.
-- **UN emblem:** official emblem of the United Nations, used as a programme mark.
-  Falsity is not a UN product.
-- **GitHub mark:** official GitHub mark; site navigation only.
-- **Music:** generated for this film, no external recording.
+- **Voice:** a British female synthetic voice, processed for presence and
+  clarity. Five lines, no vintaging on the voice.
+- **Score:** original, generated for the film. 120 BPM. Four-on-the-floor kick,
+  clap, hats, A-minor sub and mid bass, 16th-note cold arp, dark pad, impact and
+  riser.
+- **Sound design:** dial tone and rotary tick, CRT power-on, bitcrush stutter,
+  sub impacts, scanner ticks, watch beep, chime. The text hits carry sound.
+- **No old audio.** No external recording. No stock track.
+
+## Production record
+
+- **Telephone:** a still from *Television Commercials: Telephone* (1970),
+  Prelinger Archives, public domain, via the Internet Archive.
+- **Face:** AI-generated synthetic subject, not a real person. The film labels
+  the call synthetic.
+- **Voice:** synthetic TTS. Not a recording of a person.
+- **UN emblem:** official emblem of the United Nations, used as a programme
+  mark. Falsity is not a UN product.
+- **Product overlay:** simulated in the film.
+- **GitHub mark:** site navigation only.
 
 ## Product truth
 
 - No trained model, no model download, no cloud, no upload.
-- The overlay is a second look at a frame, not a verdict.
-- The film's demo is simulated. The site FAQ says so.
+- The overlay reports evidence against the call's own baseline, never a verdict.
+- The product is local. The film's modern call is simulated.
 
 ## Site context
 
-The film lives in the first viewport, right side. The site has one moving
-halftone/thermal field behind it. The second viewport is the FAQ.
+The film is the right-hand object in the first viewport. The site keeps one
+moving blue halftone/thermal field; the film is a deliberate black/white/red
+cut against it. The second viewport is the FAQ.
+
+The site itself carries no provenance list. It says the modern call is
+synthetic and that Falsity is not a UN product.
