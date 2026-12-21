@@ -37,20 +37,16 @@ Live copy:
 
 | Token | Value | Use |
 |---|---|---|
-| Ink | `#030817` | Page, field base |
-| Blue | `#4D8FFF` | Halftone dots, field |
-| Cyan | `#6CF4FF` | Signal, active accents |
-| Heat | `#FF5D3A` | Thermal light, `watch` |
-| Text | `#F4F7FF` | Primary type |
-| Film ink | `#050505` | Film cut, negative space |
-| Film paper | `#F2EFE5` | Film cut, white card |
-| Film red | `#FF2A1A` | Film cut, signal and type |
+| Ink | `#030817` | Page, field base, film negative space |
+| Blue | `#4D8FFF` | Field, film signal cubes |
+| Cyan | `#6CF4FF` | Site signal, film type and dots |
+| Heat | `#FF5D3A` | Thermal light, film anomaly |
+| Text / film paper | `#F4F7FF` | Primary type, film paper card |
 | UN blue | `#009EDB` | Official UN emblem only |
 
 Thermal colour is never the only carrier of meaning. The film and FAQ label the
-same thing in text. The site's field is blue and thermal; the film is a
-deliberate black/white/red cut against it. The Falsity mark stays blue and the
-UN emblem stays white in the film.
+same thing in text. The film uses the same ink, blue, cyan, heat and paper as the
+site; it has no red. The Falsity mark stays blue and the UN emblem stays white.
 
 ## Type
 
@@ -116,11 +112,12 @@ beside the files. No webfont request leaves the page.
 ## Film
 
 - 15 seconds, 1920×1080, 30fps. Five three-second cuts on a 120 BPM grid.
-- **World:** a brutalist data dossier. Black `#050505`, paper `#F2EFE5`, red
-  `#FF2A1A`; white/black halftone plates; 3D signal-cube clusters; red pixel
-  data; white ROI; hard cuts; giant Bricolage type and Geist Mono labels.
-- **Beats:** white halftone telephone on black; white card with a black halftone
-  face; full-bleed glitch face; the product overlay; the end card.
+- **World:** a brutalist data dossier in Falsity's palette. Ink navy `#030817`,
+  paper `#F4F7FF`, blue `#4D8FFF`, cyan `#6CF4FF`, heat `#FF5D3A`; no red.
+  White/navy halftone plates; blue/cyan 3D signal cubes; thermal-orange data
+  field; white ROI; hard cuts; giant Bricolage type and Geist Mono labels.
+- **Beats:** white halftone telephone on navy; paper-white card with a navy
+  halftone face; full-bleed glitch face; the product overlay; the end card.
 - **Copy:** "We trusted a voice." → "Then we trusted a face." → "They said a face
   couldn't be made. It can." → "Falsity shows where." → "A second look at every
   frame."
@@ -129,11 +126,21 @@ beside the files. No webfont request leaves the page.
 - **Modern call:** simulated. The face is AI-generated; the voice is synthetic
   British TTS. The film labels it `SYNTHETIC`; the FAQ answers "Is the call
   real?".
-- **Product overlay:** the ROI, red data field, scan and `WATCH` label are
-  simulated. No real call is recorded.
-- **Sound:** original 120 BPM score and sound design: dial tone, rotary ticks,
-  CRT power-on, four-on-the-floor, clap, hats, A-minor sub bass, cold arp, pad,
-  bitcrush stutter, impacts, riser, scanner ticks, watch beep and chime.
+- **Product overlay:** the ROI, thermal-orange data field, scan and `WATCH`
+  label are simulated. No real call is recorded.
+- **Sound — one motif per idea, not a texture strip:**
+  - `F/A` telephone dial tone + two rotary clicks = the old voice (0–3s).
+  - CRT power-on at 3s = the screen; the 4/4 machine clock starts there. The
+    first three seconds are a heartbeat, not a dropped beat.
+  - The same `F/A` carrier, bitcrushed at 6s = the synthetic face corrupting the
+    telephone signal.
+  - One reversed `F/A` carrier into 9s = the old voice becoming data.
+  - `A/E` sonar at 9.72s = Falsity's threshold; the `WATCH` label crosses.
+  - `A-C-E` minor from 12s = the telephone's major third resolves into the
+    score's minor chord. The `F` is gone; the `A` stays.
+  - No scanner ticks, UI beeps, chimes, random impacts or generic risers.
+- **Score:** original 120 BPM: heartbeat → 4/4 machine clock at the screen →
+  bitcrushed break at the synthetic → full drop at Falsity → minor resolve.
 - **Voice:** a British female Kokoro voice, processed for presence and clarity.
   No vintage filter on the narration.
 - **UN emblem:** official artwork on the end card, with "Made for the UN Feminism
@@ -166,6 +173,8 @@ beside the files. No webfont request leaves the page.
 - Add a third viewport, a footer, a card grid or a feature catalogue.
 - Put archive names, source links or production provenance on the site. That is
   not product information; it stays in the production record.
+- Reintroduce red into the film. The film's accents are blue, cyan and thermal
+  orange; red belongs to the reference, not to Falsity.
 
 ## Source of record
 

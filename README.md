@@ -71,8 +71,9 @@ face detector, no model runtime and no training on your calls.
 
 ## The film
 
-A 15-second typographic film in black, white and red: a voice was trusted, then
-a face, then the face could be made. Falsity gives the picture a second look.
+A 15-second typographic film in Falsity's navy, blue, cyan and thermal orange:
+a voice was trusted, then a face, then the face could be made. Falsity gives the
+picture a second look.
 
 - **Modern call:** simulated, with an AI-generated subject and voice. It is not a
   recording of a real person or a real call.
