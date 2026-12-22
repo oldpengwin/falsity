@@ -69,17 +69,6 @@ The picture area is click-through. The window does not take keyboard focus.
 The method is fixed and deterministic. There is no pre-trained model, no learned
 face detector, no model runtime and no training on your calls.
 
-## The film
-
-A 15-second typographic film in Falsity's navy, blue, cyan and thermal orange:
-a voice was trusted, then a face, then the face could be made. Falsity gives the
-picture a second look.
-
-- **Modern call:** simulated, with an AI-generated subject and voice. It is not a
-  recording of a real person or a real call.
-- **Falsity overlay:** simulated in the film.
-- **Storyboard:** [STORYBOARD.md](STORYBOARD.md).
-
 ## Limits and source
 
 Falsity is not a certified deepfake detector. It does not identify the method and

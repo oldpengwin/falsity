@@ -146,8 +146,7 @@ beside the files. No webfont request leaves the page.
 - **UN emblem:** official artwork on the end card, with "Made for the UN Feminism
   & AI programme". Falsity is not a UN product.
 - **No provenance on the site:** the page does not name the archive or the
-  production sources. The production record is in `STORYBOARD.md`.
-- **Storyboard:** `STORYBOARD.md`.
+  production sources.
 
 ## Accessibility
 
@@ -179,7 +178,6 @@ beside the files. No webfont request leaves the page.
 ## Source of record
 
 - `PRODUCT.md` — product brief and constraints.
-- `STORYBOARD.md` — film beats, timings, assets and credits.
 - `docs/styles.css` — live tokens and rules.
 - `docs/field.js` — the field.
 - `docs/index.html` — the two-viewport structure.
